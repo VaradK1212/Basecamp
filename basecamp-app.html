@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basecamp — Gear Rental &amp; Trip Planner</title>
+<meta name="description" content="Rent outdoor gear, plan a trip with live trailhead weather, and track your packing list — all in one app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>:root{--forest:#1F3A2E;--forest-deep:#152A21;--bg:#F7F4EC;--panel:#FFFFFF;--clay:#C1602A;--sky:#3E6E8E;--ink:#20261F;--ink-dim:#5B6459;--line:rgba(32,38,31,0.14);--line-strong:rgba(32,38,31,0.28);--radius:4px;--font-display:'Big Shoulders Display',sans-serif;--font-body:'Work Sans',sans-serif;--font-mono:'IBM Plex Mono',monospace;--shadow:0 10px 26px rgba(21,42,33,0.12)}[data-theme="dark"]{--bg:#141812;--panel:#1B211A;--ink:#EDEAE1;--ink-dim:#9BA396;--line:rgba(237,234,225,0.12);--line-strong:rgba(237,234,225,0.24);--shadow:0 10px 26px rgba(0,0,0,0.4)}*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);line-height:1.55;-webkit-font-smoothing:antialiased;transition:background .2s ease,color .2s ease}h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;text-transform:uppercase;letter-spacing:0.01em;margin:0;color:var(--ink)}a{color:inherit}button{font-family:inherit;cursor:pointer}img{max-width:100%;display:block;height:auto}.mono{font-family:var(--font-mono)}:focus-visible{outline:2px solid var(--clay);outline-offset:2px}.wrap{max-width:1160px;margin:0 auto;padding:0 24px}.hidden{display:none!important}.skip-link{position:absolute;left:-999px;top:0;background:var(--clay);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 4px 0}.skip-link:focus{left:0}header{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line)}.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}.brand{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-size:1.5rem;text-transform:uppercase}.brand svg{width:28px;height:28px}nav.primary ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}nav.primary a{display:block;padding:9px 14px;border-radius:var(--radius);font-size:0.85rem;font-weight:600;text-transform:uppercase;letter-spacing:0.03em;color:var(--ink-dim);transition:background .15s ease,color .15s ease}nav.primary a:hover{color:var(--ink);background:var(--line)}nav.primary a.active{color:#fff;background:var(--forest)}.nav-right{display:flex;align-items:center;gap:10px}.icon-btn{background:var(--panel);border:1px solid var(--line-strong);color:var(--ink);width:38px;height:38px;border-radius:var(--radius);display:flex;align-items:center;justify-content:center;position:relative;font-size:1rem}.count-badge{position:absolute;top:-6px;right:-6px;background:var(--clay);color:#fff;font-family:var(--font-mono);font-size:0.62rem;min-width:17px;height:17px;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0 3px}.hamburger{display:none}.btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--forest);background:transparent;color:var(--forest);padding:11px 20px;border-radius:var(--radius);font-weight:600;font-size:0.86rem;text-transform:uppercase;letter-spacing:0.03em;transition:all .15s ease}[data-theme="dark"] .btn{border-color:var(--line-strong);color:var(--ink)}.btn:hover{background:var(--forest);color:#fff;border-color:var(--forest)}.btn.primary{background:var(--clay);color:#fff;border-color:var(--clay)}.btn.primary:hover{background:#a34e21;border-color:#a34e21}.btn.small{padding:8px 14px;font-size:0.76rem}.btn:disabled{opacity:.4;cursor:default;pointer-events:none}.hero{position:relative;padding:76px 0 60px;overflow:hidden}.contour-bg{position:absolute;inset:0;z-index:0;opacity:0.5;pointer-events:none}.hero .wrap{position:relative;z-index:1}.hero-eyebrow{font-family:var(--font-mono);font-size:0.78rem;color:var(--clay);text-transform:uppercase;letter-spacing:0.08em}.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:0.98;margin-top:12px}.hero h1 .accent{color:var(--clay)}.hero p.lead{font-size:1.08rem;color:var(--ink-dim);max-width:52ch;margin-top:18px}.hero-actions{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:52px;border-radius:var(--radius);overflow:hidden}.stat-strip .stat{background:var(--panel);padding:20px}.stat-strip .num{font-family:var(--font-mono);font-size:1.5rem;color:var(--clay)}.stat-strip .label{font-size:0.76rem;color:var(--ink-dim);margin-top:4px;text-transform:uppercase;letter-spacing:0.02em}.view{padding:56px 0}.section-head{margin-bottom:30px}.section-head .eyebrow{font-family:var(--font-mono);font-size:0.76rem;color:var(--clay);text-transform:uppercase;letter-spacing:0.06em;display:block;margin-bottom:8px}.section-head h2{font-size:2.1rem}.section-head p{color:var(--ink-dim);margin-top:8px;max-width:60ch;font-family:var(--font-body);text-transform:none}.controls{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:22px}.search-box{display:flex;align-items:center;gap:8px;flex:1;min-width:200px}.search-box input{flex:1;border:1px solid var(--line-strong);background:var(--bg);color:var(--ink);padding:9px 12px;border-radius:var(--radius);font-family:var(--font-body);font-size:0.9rem}.chip-group{display:flex;flex-wrap:wrap;gap:8px}.chip{font-family:var(--font-mono);font-size:0.74rem;border:1px solid var(--line-strong);background:transparent;color:var(--ink-dim);padding:7px 13px;border-radius:20px;transition:all .15s ease}.chip.active,.chip:hover{border-color:var(--clay);color:var(--clay)}.sort-select{font-family:var(--font-mono);font-size:0.78rem;background:var(--bg);color:var(--ink);border:1px solid var(--line-strong);border-radius:var(--radius);padding:9px 11px}.results-count{font-family:var(--font-mono);font-size:0.76rem;color:var(--ink-dim);margin-bottom:16px}.gear-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}.gear-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;opacity:0;transform:translateY(14px);transition:opacity .4s ease,transform .4s ease,box-shadow .2s ease;display:flex;flex-direction:column}.gear-card.revealed{opacity:1;transform:translateY(0)}.gear-card:hover{box-shadow:var(--shadow)}.gear-img-wrap{aspect-ratio:4/3;background:var(--line);overflow:hidden;position:relative}.gear-img-wrap img{width:100%;height:100%;object-fit:cover;transition:opacity .3s ease;opacity:0}.gear-img-wrap img.loaded{opacity:1}.gear-body{padding:16px 16px 18px;display:flex;flex-direction:column;flex:1}.gear-tag-row{display:flex;justify-content:space-between;align-items:center}.gear-cat{font-family:var(--font-mono);font-size:0.68rem;color:var(--sky);text-transform:uppercase}.wish-btn{background:none;border:none;font-size:1.1rem;color:var(--ink-dim);line-height:1}.wish-btn.active{color:var(--clay)}.gear-title{font-size:1.15rem;margin-top:8px}.gear-desc{font-size:0.86rem;color:var(--ink-dim);margin-top:6px;flex:1;text-transform:none;font-family:var(--font-body)}.gear-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}.price{font-family:var(--font-mono);font-weight:600;color:var(--ink)}.price span{color:var(--ink-dim);font-weight:400;font-size:0.78rem}.empty-state{font-family:var(--font-mono);color:var(--ink-dim);font-size:0.9rem;text-align:center;padding:40px;border:1px dashed var(--line-strong);border-radius:var(--radius);grid-column:1/-1}.overlay{position:fixed;inset:0;background:rgba(20,24,18,0.45);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s ease}.overlay.open{opacity:1;pointer-events:auto}.drawer{position:fixed;top:0;right:0;height:100%;width:min(400px,92vw);background:var(--panel);z-index:95;box-shadow:-8px 0 30px rgba(0,0,0,0.25);transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column}.drawer.open{transform:translateX(0)}.drawer-head{padding:22px 22px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.drawer-head h3{font-size:1.4rem}.close-btn{background:none;border:none;font-size:1.4rem;color:var(--ink)}.drawer-items{flex:1;overflow-y:auto;padding:14px 22px}.drawer-item{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px dashed var(--line)}.drawer-item .di-title{font-weight:600;font-size:0.94rem;text-transform:none;font-family:var(--font-body)}.qty-row{display:flex;align-items:center;gap:8px;margin-top:7px}.qty-btn{width:22px;height:22px;border:1px solid var(--line-strong);background:var(--bg);font-family:var(--font-mono);border-radius:2px}.remove-link{font-family:var(--font-mono);font-size:0.68rem;color:var(--clay);background:none;border:none;text-decoration:underline;margin-top:7px}.drawer-foot{padding:18px 22px 24px;border-top:1px solid var(--line)}.total-row{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:1rem;margin-bottom:14px}.planner-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:32px}.planner-form{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.field{margin-bottom:16px}.field label{display:block;font-family:var(--font-mono);font-size:0.7rem;text-transform:uppercase;color:var(--ink-dim);margin-bottom:6px}.field input,.field select{width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--ink);padding:10px 12px;border-radius:var(--radius);font-family:var(--font-body);font-size:0.92rem}.field .err{font-family:var(--font-mono);font-size:0.68rem;color:var(--clay);margin-top:5px;min-height:1em}.weather-panel{background:var(--forest);color:#fff;border-radius:var(--radius);padding:24px;min-height:220px;display:flex;flex-direction:column;justify-content:center}.weather-panel .placeholder{font-family:var(--font-mono);font-size:0.85rem;opacity:0.7}.weather-loc{font-family:var(--font-display);font-size:1.6rem;text-transform:uppercase}.weather-temp{font-family:var(--font-mono);font-size:2.6rem;margin-top:8px}.weather-desc{font-family:var(--font-mono);font-size:0.85rem;opacity:0.85;margin-top:4px}.weather-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.weather-grid .wcell{background:rgba(255,255,255,0.08);border-radius:var(--radius);padding:10px;text-align:center}.weather-grid .wcell .v{font-family:var(--font-mono);font-size:1rem}.weather-grid .wcell .l{font-size:0.66rem;opacity:0.7;text-transform:uppercase;margin-top:3px}.packing-list{margin-top:26px}.packing-item{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.packing-item input{width:16px;height:16px}.packing-item.checked span{text-decoration:line-through;color:var(--ink-dim)}.add-pack-row{display:flex;gap:8px;margin-top:14px}.add-pack-row input{flex:1;padding:9px 12px;border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--bg);color:var(--ink)}.dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.dash-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}.dash-card h4{font-size:1rem;margin-bottom:4px}.dash-card .big{font-family:var(--font-mono);font-size:2rem;color:var(--clay);margin:8px 0}.dash-list{list-style:none;margin:0;padding:0}.dash-list li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:0.9rem;display:flex;justify-content:space-between}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.field textarea{width:100%;min-height:120px;background:var(--bg);border:1px solid var(--line-strong);color:var(--ink);padding:10px 12px;border-radius:var(--radius);font-family:var(--font-body);resize:vertical}.success-box{border:1px solid var(--sky);background:rgba(62,110,142,0.08);border-radius:var(--radius);padding:16px 18px;font-family:var(--font-mono);font-size:0.84rem;color:var(--sky);display:none;margin-bottom:18px}.success-box.show{display:block}.info-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.info-card .k{font-family:var(--font-mono);font-size:0.68rem;text-transform:uppercase;color:var(--clay);display:block;margin-top:16px}.info-card .k:first-child{margin-top:0}#toastWrap{position:fixed;bottom:20px;right:20px;z-index:120;display:flex;flex-direction:column;gap:8px}.toast{background:var(--forest);color:#fff;padding:12px 18px;border-radius:var(--radius);font-family:var(--font-mono);font-size:0.82rem;box-shadow:var(--shadow);animation:toastIn .25s ease,toastOut .25s ease 2.5s forwards}@keyframes toastIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}@keyframes toastOut{to{opacity:0;transform:translateY(-6px)}}footer{border-top:1px solid var(--line);padding:28px 0;margin-top:20px;font-family:var(--font-mono);font-size:0.74rem;color:var(--ink-dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}@media (max-width:900px){.planner-grid{grid-template-columns:1fr}.dash-grid{grid-template-columns:1fr 1fr}}@media (max-width:760px){nav.primary{position:fixed;top:65px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .25s ease;z-index:59;padding:10px 0}nav.primary.open{transform:translateY(0)}nav.primary ul{flex-direction:column;padding:0 20px}nav.primary a{padding:12px 8px}.hamburger{display:flex;align-items:center;justify-content:center}.contact-grid{grid-template-columns:1fr}.stat-strip{grid-template-columns:repeat(2,1fr)}.dash-grid{grid-template-columns:1fr}}@media (prefers-reduced-motion:reduce){*{animation-duration:0.01ms!important;animation-iteration-count:1!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav-inner">
+    <a href="#home" class="brand">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20L10 6L13 12L16 7L21 20H3Z" fill="#C1602A"/><circle cx="18" cy="5" r="2" fill="#3E6E8E"/></svg>
+      Basecamp
+    </a>
+    <nav class="primary" id="navPrimary">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#gear">Gear</a></li>
+        <li><a href="#planner">Planner</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <button class="icon-btn" id="cartOpenBtn" aria-label="Open cart">
+        🎒<span class="count-badge" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☀</button>
+      <button class="icon-btn hamburger" id="hamburger" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <div id="view-home" class="view-container">
+    <section class="hero">
+      <svg class="contour-bg" viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,150 Q200,50 400,150 T800,150" stroke="#C1602A" stroke-width="1" fill="none" opacity="0.3"/>
+        <path d="M0,180 Q200,90 400,180 T800,180" stroke="#3E6E8E" stroke-width="1" fill="none" opacity="0.25"/>
+        <path d="M0,210 Q200,130 400,210 T800,210" stroke="#1F3A2E" stroke-width="1" fill="none" opacity="0.3"/>
+      </svg>
+      <div class="wrap">
+        <span class="hero-eyebrow">gear rental · trip planning · one app</span>
+        <h1>Plan the trip.<br>Rent the <span class="accent">gear</span>.<br>Check the weather.</h1>
+        <p class="lead">Basecamp is a single web app for outdoor trips: browse rentable gear, check live conditions at your trailhead, build a packing list, and keep it all saved in your browser — no account required.</p>
+        <div class="hero-actions">
+          <a href="#gear" class="btn primary">Browse gear →</a>
+          <a href="#planner" class="btn">Plan a trip</a>
+        </div>
+        <div class="stat-strip">
+          <div class="stat"><div class="num mono">12</div><div class="label">gear items</div></div>
+          <div class="stat"><div class="num mono">5</div><div class="label">categories</div></div>
+          <div class="stat"><div class="num mono">live</div><div class="label">trail weather</div></div>
+          <div class="stat"><div class="num mono">0</div><div class="label">accounts needed</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view wrap">
+      <div class="section-head">
+        <span class="eyebrow">what's under the hood</span>
+        <h2>One app, everything saved locally</h2>
+      </div>
+      <div class="gear-grid">
+        <article class="gear-card revealed" style="padding:20px;">
+          <h3 class="gear-title">Cart &amp; wishlist persist</h3>
+          <p class="gear-desc">Add gear, close the tab, come back tomorrow — your cart and saved items are still there via localStorage.</p>
+        </article>
+        <article class="gear-card revealed" style="padding:20px;">
+          <h3 class="gear-title">Live trailhead weather</h3>
+          <p class="gear-desc">The planner calls the Open-Meteo API in real time so you can check conditions before you pack.</p>
+        </article>
+        <article class="gear-card revealed" style="padding:20px;">
+          <h3 class="gear-title">Fast by design</h3>
+          <p class="gear-desc">Single-page routing, lazy-loaded images, and debounced search keep this app light and quick.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= GEAR ================= -->
+  <div id="view-gear" class="view-container hidden">
+    <section class="view wrap">
+      <div class="section-head">
+        <span class="eyebrow">catalog</span>
+        <h2>Rent gear</h2>
+        <p>Filter by category, search by name, sort by price — your last filters are remembered next time you visit.</p>
+      </div>
+
+      <div class="controls">
+        <div class="search-box">
+          <input type="text" id="gearSearch" placeholder="Search gear…" aria-label="Search gear">
+        </div>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <select id="gearSort" class="sort-select" aria-label="Sort gear">
+            <option value="title">A–Z</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select>
+          <button class="btn small" id="resetGearFilters">Reset</button>
+        </div>
+      </div>
+      <div class="chip-group" id="categoryChips" style="margin-bottom:18px;"></div>
+      <div class="results-count mono" id="gearResultsCount"></div>
+      <div class="gear-grid" id="gearGrid"></div>
+    </section>
+  </div>
+
+  <!-- ================= PLANNER ================= -->
+  <div id="view-planner" class="view-container hidden">
+    <section class="view wrap">
+      <div class="section-head">
+        <span class="eyebrow">trip planner</span>
+        <h2>Check conditions, build your list</h2>
+        <p>Enter a trailhead, town, or park name to pull live weather, then track what you still need to pack.</p>
+      </div>
+
+      <div class="planner-grid">
+        <div>
+          <div class="planner-form">
+            <form id="plannerForm" novalidate>
+              <div class="field">
+                <label for="tripLocation">Trailhead or town</label>
+                <input type="text" id="tripLocation" placeholder="e.g. Manali, or Yosemite Valley">
+                <div class="err" id="err-tripLocation"></div>
+              </div>
+              <button type="submit" class="btn primary">Check weather</button>
+            </form>
+          </div>
+
+          <div class="packing-list">
+            <h3 style="font-size:1.1rem; margin-bottom:12px;">Packing list</h3>
+            <div id="packingList"></div>
+            <div class="add-pack-row">
+              <input type="text" id="newPackItem" placeholder="Add an item…" aria-label="New packing item">
+              <button class="btn small" id="addPackBtn">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="weather-panel" id="weatherPanel">
+          <p class="placeholder">Enter a location to see live trailhead conditions here.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= DASHBOARD ================= -->
+  <div id="view-dashboard" class="view-container hidden">
+    <section class="view wrap">
+      <div class="section-head">
+        <span class="eyebrow">your trip</span>
+        <h2>Dashboard</h2>
+        <p>Everything saved in this browser — cart, wishlist, and packing progress.</p>
+      </div>
+      <div class="dash-grid">
+        <div class="dash-card">
+          <h4>Cart</h4>
+          <div class="big" id="dashCartCount">0</div>
+          <p class="mono" style="font-size:0.8rem; color:var(--ink-dim);" id="dashCartTotal">$0</p>
+          <ul class="dash-list" id="dashCartList"></ul>
+        </div>
+        <div class="dash-card">
+          <h4>Wishlist</h4>
+          <div class="big" id="dashWishCount">0</div>
+          <ul class="dash-list" id="dashWishList"></ul>
+        </div>
+        <div class="dash-card">
+          <h4>Packing progress</h4>
+          <div class="big" id="dashPackProgress">0/0</div>
+          <p class="mono" style="font-size:0.8rem; color:var(--ink-dim);">Checked off in the planner</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= CONTACT ================= -->
+  <div id="view-contact" class="view-container hidden">
+    <section class="view wrap">
+      <div class="section-head">
+        <span class="eyebrow">get in touch</span>
+        <h2>Contact</h2>
+        <p>Drafts autosave as you type — close the tab mid-sentence and it'll be here when you're back.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <div class="draft-note mono hidden" id="draftNote" style="font-size:0.76rem; color:var(--ink-dim); margin-bottom:16px;">↺ Draft restored from your last visit</div>
+          <div class="success-box mono" id="successBox">Message queued — thanks for reaching out. This form doesn't send anywhere live, but it just proved the validation and storage logic works end to end.</div>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name">
+              <div class="err" id="err-name"></div>
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input type="text" id="contact-email">
+              <div class="err" id="err-email"></div>
+            </div>
+            <div class="field">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject">
+              <div class="err" id="err-subject"></div>
+            </div>
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message"></textarea>
+              <div class="err" id="err-message"></div>
+            </div>
+            <div style="display:flex; gap:12px;">
+              <button type="submit" class="btn primary">Send message</button>
+              <button type="button" class="btn" id="clearDraftBtn">Clear draft</button>
+            </div>
+          </form>
+        </div>
+        <div class="info-card">
+          <span class="k">Rentals</span>
+          Pickup and return at the Basecamp counter, 8am–6pm daily
+          <span class="k">Trip advice</span>
+          Message us your route and dates for a packing recommendation
+          <span class="k">Note</span>
+          This form is a front-end demo — it validates and saves locally, but doesn't send email.
+        </div>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Cart">
+  <div class="drawer-head">
+    <h3>Your gear</h3>
+    <button class="close-btn" id="cartCloseBtn" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="drawer-items" id="drawerItems"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Estimated total</span><span id="drawerTotal">$0</span></div>
+    <a href="#contact" class="btn primary" style="width:100%; justify-content:center;" id="drawerCheckoutBtn">Reserve this gear</a>
+  </div>
+</aside>
+
+<div id="toastWrap" aria-live="polite"></div>
+
+<footer class="wrap">
+  <span>© 2026 Basecamp. Built with HTML, CSS &amp; JavaScript — no framework, no backend.</span>
+  <span>Weather via Open-Meteo · state via localStorage</span>
+</footer>
+
+<script>const GEAR=[{id:"tent-2p",title:"2-Person Backpacking Tent",category:"Shelter",price:12,unit:"/night",img:"https://picsum.photos/seed/tent2p/500/375",desc:"Freestanding 3-season tent, packs under 1.4kg. Fits two with gear vestibule."},{id:"tent-4p",title:"4-Person Basecamp Tent",category:"Shelter",price:18,unit:"/night",img:"https://picsum.photos/seed/tent4p/500/375",desc:"Roomy family tent with full-height doors and mesh ceiling for stargazing."},{id:"pack-60",title:"60L Trekking Backpack",category:"Carry",price:9,unit:"/night",img:"https://picsum.photos/seed/pack60/500/375",desc:"Adjustable torso harness, rain cover included, hip-belt pockets."},{id:"pack-30",title:"30L Daypack",category:"Carry",price:5,unit:"/night",img:"https://picsum.photos/seed/pack30/500/375",desc:"Lightweight day hiking pack with hydration sleeve."},{id:"stove-canister",title:"Canister Camp Stove",category:"Cook",price:6,unit:"/night",img:"https://picsum.photos/seed/stovecan/500/375",desc:"Boils 1L in under 3 minutes. Piezo ignition, wind-resistant burner."},{id:"cookset",title:"2-Pot Cook Set",category:"Cook",price:4,unit:"/night",img:"https://picsum.photos/seed/cookset/500/375",desc:"Nesting aluminum pots with folding handles and lids."},{id:"sleep-bag-20",title:"20°F Sleeping Bag",category:"Sleep",price:8,unit:"/night",img:"https://picsum.photos/seed/bag20/500/375",desc:"Synthetic fill, mummy shape, compresses to the size of a loaf of bread."},{id:"sleep-pad",title:"Insulated Sleep Pad",category:"Sleep",price:5,unit:"/night",img:"https://picsum.photos/seed/pad/500/375",desc:"Self-inflating pad, R-value 4.2, packs to water-bottle size."},{id:"headlamp",title:"Rechargeable Headlamp",category:"Gear",price:3,unit:"/night",img:"https://picsum.photos/seed/headlamp/500/375",desc:"350 lumens, red night-vision mode, USB-C charging."},{id:"poles",title:"Trekking Pole Pair",category:"Gear",price:4,unit:"/night",img:"https://picsum.photos/seed/poles/500/375",desc:"Collapsible carbon poles with cork grips and mud baskets."},{id:"water-filter",title:"Gravity Water Filter",category:"Gear",price:5,unit:"/night",img:"https://picsum.photos/seed/filter/500/375",desc:"Filters 4L in under 3 minutes, removes bacteria and protozoa."},{id:"tarp",title:"Ultralight Rain Tarp",category:"Shelter",price:4,unit:"/night",img:"https://picsum.photos/seed/tarp/500/375",desc:"9x9ft silnylon tarp with guylines, packs to fist size."}];const DEFAULT_PACKING=[{text:"Map and compass / offline GPS",done:false},{text:"First-aid kit",done:false},{text:"Extra layers",done:false},{text:"1L water per 2 hours hiked",done:false}];const KEYS={theme:"basecamp:theme",cart:"basecamp:cart",wishlist:"basecamp:wishlist",gearFilters:"basecamp:gear-filters",packing:"basecamp:packing",draft:"basecamp:contact-draft"};function get(key,fallback){try{const raw=localStorage.getItem(key);return raw===null?fallback:JSON.parse(raw);}
+catch(e){return fallback;}}
+function set(key,value){try{localStorage.setItem(key,JSON.stringify(value));}
+catch(e){}}
+let cart=get(KEYS.cart,{});let wishlist=get(KEYS.wishlist,[]);let packing=get(KEYS.packing,DEFAULT_PACKING);function debounce(fn,delay){let t;return function(...args){clearTimeout(t);t=setTimeout(()=>fn.apply(this,args),delay);};}
+function toast(msg){const wrap=document.getElementById('toastWrap');const el=document.createElement('div');el.className='toast';el.textContent=msg;wrap.appendChild(el);setTimeout(()=>el.remove(),2800);}
+function byId(id){return GEAR.find(g=>g.id===id);}
+function applyTheme(theme){document.documentElement.setAttribute('data-theme',theme);const btn=document.getElementById('themeToggle');if(btn)btn.textContent=theme==='light'?'☾':'☀';}
+function initTheme(){applyTheme(get(KEYS.theme,'dark'));document.getElementById('themeToggle').addEventListener('click',()=>{const cur=document.documentElement.getAttribute('data-theme')||'dark';const next=cur==='dark'?'light':'dark';applyTheme(next);set(KEYS.theme,next);});}
+let imgObserver;function initImgObserver(){imgObserver=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){const img=entry.target;if(img.dataset.src){img.src=img.dataset.src;img.removeAttribute('data-src');}
+img.addEventListener('load',()=>img.classList.add('loaded'),{once:true});imgObserver.unobserve(img);}});},{rootMargin:"200px 0px"});}
+function observeLazyImages(container){container.querySelectorAll('img[data-src]').forEach(img=>imgObserver.observe(img));}
+let revealObserver;function initRevealObserver(){revealObserver=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');revealObserver.unobserve(e.target);}});},{threshold:0.08});}
+function cartCount(){return Object.values(cart).reduce((s,q)=>s+q,0);}
+function cartTotal(){return Object.entries(cart).reduce((s,[id,q])=>s+byId(id).price*q,0);}
+function addToCart(id){cart[id]=(cart[id]||0)+1;set(KEYS.cart,cart);renderCartBadge();renderCartDrawer();toast(byId(id).title+" added to cart");}
+function updateCartQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];set(KEYS.cart,cart);renderCartBadge();renderCartDrawer();}
+function removeFromCart(id){delete cart[id];set(KEYS.cart,cart);renderCartBadge();renderCartDrawer();}
+function renderCartBadge(){document.getElementById('cartCount').textContent=cartCount();}
+function renderCartDrawer(){const wrap=document.getElementById('drawerItems');const ids=Object.keys(cart);if(ids.length===0){wrap.innerHTML='<p class="empty-state" style="border:none; padding:30px 0;">Cart is empty — rent some gear.</p>';}else{wrap.innerHTML=ids.map(id=>{const g=byId(id),q=cart[id];return`<div class="drawer-item"><div><div class="di-title">${g.title}</div><div class="qty-row"><button class="qty-btn"data-act="dec"data-id="${id}">−</button><span class="mono">${q}</span><button class="qty-btn"data-act="inc"data-id="${id}">+</button></div><button class="remove-link"data-act="remove"data-id="${id}">Remove</button></div><div class="mono">$${(g.price*q).toFixed(0)}${g.unit}</div></div>`;}).join('');wrap.querySelectorAll('[data-act]').forEach(btn=>{btn.addEventListener('click',()=>{const id=btn.dataset.id,act=btn.dataset.act;if(act==='inc')updateCartQty(id,1);if(act==='dec')updateCartQty(id,-1);if(act==='remove')removeFromCart(id);});});}
+document.getElementById('drawerTotal').textContent='$'+cartTotal().toFixed(0);}
+function openDrawer(){document.getElementById('cartDrawer').classList.add('open');document.getElementById('overlay').classList.add('open');}
+function closeDrawer(){document.getElementById('cartDrawer').classList.remove('open');document.getElementById('overlay').classList.remove('open');}
+function toggleWishlist(id){wishlist=wishlist.includes(id)?wishlist.filter(w=>w!==id):[...wishlist,id];set(KEYS.wishlist,wishlist);}
+const VIEWS=["home","gear","planner","dashboard","contact"];function navigate(){const hash=(location.hash||"#home").replace('#','');const view=VIEWS.includes(hash)?hash:"home";VIEWS.forEach(v=>{document.getElementById('view-'+v).classList.toggle('hidden',v!==view);});document.querySelectorAll('nav.primary a').forEach(a=>{a.classList.toggle('active',a.getAttribute('href')==='#'+view);});document.getElementById('navPrimary').classList.remove('open');window.scrollTo({top:0,behavior:'instant'in window?'instant':'auto'});if(view==='gear')renderGearGrid();if(view==='dashboard')renderDashboard();if(view==='planner')renderPacking();}
+window.addEventListener('hashchange',navigate);const defaultGearFilters={category:"All",search:"",sort:"title"};let gearFilters=Object.assign({},defaultGearFilters,get(KEYS.gearFilters,{}));function persistGearFilters(){set(KEYS.gearFilters,gearFilters);}
+function renderGearControls(){const cats=["All",...new Set(GEAR.map(g=>g.category))];const chipWrap=document.getElementById('categoryChips');chipWrap.innerHTML='';cats.forEach(c=>{const btn=document.createElement('button');btn.className='chip'+(gearFilters.category===c?' active':'');btn.textContent=c;btn.addEventListener('click',()=>{gearFilters.category=c;persistGearFilters();renderGearControls();renderGearGrid();});chipWrap.appendChild(btn);});document.getElementById('gearSearch').value=gearFilters.search;document.getElementById('gearSort').value=gearFilters.sort;}
+function getFilteredGear(){let list=GEAR.filter(g=>{const matchCat=gearFilters.category==="All"||g.category===gearFilters.category;const matchSearch=!gearFilters.search||(g.title+" "+g.desc).toLowerCase().includes(gearFilters.search.toLowerCase());return matchCat&&matchSearch;});if(gearFilters.sort==='price-asc')list.sort((a,b)=>a.price-b.price);else if(gearFilters.sort==='price-desc')list.sort((a,b)=>b.price-a.price);else list.sort((a,b)=>a.title.localeCompare(b.title));return list;}
+function renderGearGrid(){const grid=document.getElementById('gearGrid');const list=getFilteredGear();document.getElementById('gearResultsCount').textContent=`${list.length}item${list.length!==1?'s':''}found`;if(list.length===0){grid.innerHTML='<div class="empty-state">No gear matches that search. Try a different category or term.</div>';return;}
+grid.innerHTML=list.map(g=>{const saved=wishlist.includes(g.id);return`<article class="gear-card"><div class="gear-img-wrap"><img data-src="${g.img}"alt="${g.title}"width="500"height="375"loading="lazy"decoding="async"></div><div class="gear-body"><div class="gear-tag-row"><span class="gear-cat mono">${g.category}</span><button class="wish-btn ${saved?'active':''}"data-id="${g.id}"aria-label="Save ${g.title}">${saved?'♥':'♡'}</button></div><h3 class="gear-title">${g.title}</h3><p class="gear-desc">${g.desc}</p><div class="gear-foot"><span class="price">$${g.price}<span>${g.unit}</span></span><button class="btn small primary"data-id="${g.id}"data-act="add">Add to cart</button></div></div></article>`;}).join('');grid.querySelectorAll('.gear-card').forEach(c=>revealObserver.observe(c));observeLazyImages(grid);grid.querySelectorAll('[data-act="add"]').forEach(btn=>{btn.addEventListener('click',()=>addToCart(btn.dataset.id));});grid.querySelectorAll('.wish-btn').forEach(btn=>{btn.addEventListener('click',()=>{toggleWishlist(btn.dataset.id);renderGearGrid();if(location.hash==='#dashboard')renderDashboard();});});}
+const debouncedSearch=debounce((val)=>{gearFilters.search=val;persistGearFilters();renderGearGrid();},300);async function fetchWeather(place){const panel=document.getElementById('weatherPanel');panel.innerHTML='<p class="placeholder">Looking up conditions…</p>';try{const geoRes=await fetch(`https:const geoData=await geoRes.json();if(!geoData.results||geoData.results.length===0){panel.innerHTML='<p class="placeholder">No location found — try a nearby town or park name.</p>';return;}
+const loc=geoData.results[0];const wxRes=await fetch(`https:const wxData=await wxRes.json();const cur=wxData.current;panel.innerHTML=`<div class="weather-loc">${loc.name}${loc.admin1?', '+loc.admin1:''}</div><div class="weather-temp">${Math.round(cur.temperature_2m)}°C</div><div class="weather-desc">Current trailhead conditions</div><div class="weather-grid"><div class="wcell"><div class="v mono">${Math.round(cur.wind_speed_10m)}km/h</div><div class="l">Wind</div></div><div class="wcell"><div class="v mono">${cur.relative_humidity_2m}%</div><div class="l">Humidity</div></div><div class="wcell"><div class="v mono">${loc.country||'—'}</div><div class="l">Region</div></div></div>`;}catch(err){panel.innerHTML='<p class="placeholder">Couldn\'t reach the weather service right now — check your connection and try again.</p>';}}
+function initPlannerForm(){const form=document.getElementById('plannerForm');form.addEventListener('submit',(e)=>{e.preventDefault();const place=document.getElementById('tripLocation').value.trim();const errEl=document.getElementById('err-tripLocation');if(place.length<2){errEl.textContent='Enter a location to check trail conditions.';return;}
+errEl.textContent='';fetchWeather(place);});}
+function renderPacking(){const wrap=document.getElementById('packingList');wrap.innerHTML=packing.map((item,i)=>`<label class="packing-item ${item.done?'checked':''}"><input type="checkbox"data-i="${i}"${item.done?'checked':''}><span>${item.text}</span></label>`).join('');wrap.querySelectorAll('input[type="checkbox"]').forEach(cb=>{cb.addEventListener('change',()=>{const i=parseInt(cb.dataset.i);packing[i].done=cb.checked;set(KEYS.packing,packing);renderPacking();});});}
+function initPackingAdd(){document.getElementById('addPackBtn').addEventListener('click',addPackItem);document.getElementById('newPackItem').addEventListener('keydown',(e)=>{if(e.key==='Enter'){e.preventDefault();addPackItem();}});}
+function addPackItem(){const input=document.getElementById('newPackItem');const val=input.value.trim();if(!val)return;packing.push({text:val,done:false});set(KEYS.packing,packing);input.value='';renderPacking();}
+function renderDashboard(){document.getElementById('dashCartCount').textContent=cartCount();document.getElementById('dashCartTotal').textContent='$'+cartTotal().toFixed(0);document.getElementById('dashWishCount').textContent=wishlist.length;const cartList=document.getElementById('dashCartList');const ids=Object.keys(cart);cartList.innerHTML=ids.length?ids.map(id=>`<li><span>${byId(id).title}</span><span class="mono">×${cart[id]}</span></li>`).join(''):'<li>No gear reserved yet</li>';const wishList=document.getElementById('dashWishList');wishList.innerHTML=wishlist.length?wishlist.map(id=>`<li><span>${byId(id).title}</span><span class="mono">$${byId(id).price}${byId(id).unit}</span></li>`).join(''):'<li>Nothing saved yet</li>';const packDone=packing.filter(p=>p.done).length;document.getElementById('dashPackProgress').textContent=`${packDone}/${packing.length}`;}
+function initContactForm(){const fields=['name','email','subject','message'];const els={};fields.forEach(f=>els[f]=document.getElementById('contact-'+f));const draft=get(KEYS.draft,null);if(draft){let has=false;fields.forEach(f=>{if(draft[f]){els[f].value=draft[f];has=true;}});if(has)document.getElementById('draftNote').classList.remove('hidden');}
+function saveDraft(){const data={};fields.forEach(f=>data[f]=els[f].value);set(KEYS.draft,data);}
+fields.forEach(f=>els[f].addEventListener('input',debounce(saveDraft,250)));function setErr(f,msg){document.getElementById('err-'+f).textContent=msg;els[f].classList.toggle('error-field',!!msg);}
+function validate(){let valid=true;if(els.name.value.trim().length<2){setErr('name','Enter your name.');valid=false;}else setErr('name','');const emailOk=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(els.email.value.trim());if(!emailOk){setErr('email','Enter a valid email address.');valid=false;}else setErr('email','');if(els.subject.value.trim().length<3){setErr('subject','Give it a short subject.');valid=false;}else setErr('subject','');if(els.message.value.trim().length<10){setErr('message','Message should be at least 10 characters.');valid=false;}else setErr('message','');return valid;}
+document.getElementById('contactForm').addEventListener('submit',(e)=>{e.preventDefault();if(!validate())return;document.getElementById('successBox').classList.add('show');e.target.reset();localStorage.removeItem(KEYS.draft);document.getElementById('draftNote').classList.add('hidden');toast('Message queued');});document.getElementById('clearDraftBtn').addEventListener('click',()=>{fields.forEach(f=>{els[f].value='';setErr(f,'');});localStorage.removeItem(KEYS.draft);document.getElementById('draftNote').classList.add('hidden');});}
+document.addEventListener('DOMContentLoaded',()=>{initTheme();initImgObserver();initRevealObserver();renderCartBadge();renderCartDrawer();renderGearControls();initPlannerForm();initPackingAdd();initContactForm();navigate();document.getElementById('cartOpenBtn').addEventListener('click',openDrawer);document.getElementById('cartCloseBtn').addEventListener('click',closeDrawer);document.getElementById('overlay').addEventListener('click',closeDrawer);document.getElementById('hamburger').addEventListener('click',()=>{document.getElementById('navPrimary').classList.toggle('open');});document.getElementById('gearSearch').addEventListener('input',(e)=>debouncedSearch(e.target.value));document.getElementById('gearSort').addEventListener('change',(e)=>{gearFilters.sort=e.target.value;persistGearFilters();renderGearGrid();});document.getElementById('resetGearFilters').addEventListener('click',()=>{gearFilters=Object.assign({},defaultGearFilters);persistGearFilters();renderGearControls();renderGearGrid();});});</script>
+</body>
+</html>
